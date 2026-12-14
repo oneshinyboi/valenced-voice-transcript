@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "name": "Voice message transcript",
+  "description": "Valenced plugin repository: on-device voice message transcription for Discord on Android.",
+  "plugins": {
+    "app.voicetranscript": {
+      "name": "Voice Message Transcription",
+      "description": "On-device transcription for voice messages, with a synced transcript you can click to seek.",
+      "author": "voice-transcript",
+      "channels": {
+        "latest": "0.4.0"
+      },
+      "versions": {
+        "0.4.0": {
+          "url": "https://oneshinyboi.github.io/valenced-voice-transcript/app.voicetranscript@0.4.0.zip",
+          "sha256": "edf944c14d011afa40d13566388b0223e3013081127acbde243fcc6d7f550633",
+          "size": 27101,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
