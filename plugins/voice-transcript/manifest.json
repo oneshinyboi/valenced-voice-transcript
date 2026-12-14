@@ -1,0 +1,19 @@
+{
+    "format": 1,
+    "id": "app.voicetranscript",
+    "name": "Voice Message Transcription",
+    "description": "On-device transcription for voice messages, with a synced transcript you can click to seek.",
+    "author": "voice-transcript",
+    "version": "0.4.0",
+    "dependencies": {
+        "valenced.api": { "version": ">=1" },
+        "discord": { "version": "*" }
+    },
+    "dist": {
+        "script": "index.js",
+        "android": {
+            "path": "plugin.jar",
+            "class": "app.voicetranscript.VoiceTranscriptPlugin"
+        }
+    }
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="Illustration of the transcript panel: five lines of text with the third line highlighted, above a play control and a time readout">
+  <rect width="900" height="620" rx="18" fill="#e8ecf3"/>
+  <text x="40" y="52" font-family="Inter, Segoe UI, sans-serif" font-size="19" fill="#5c6470" letter-spacing="1">
+    Illustration — the transcript panel, not a screenshot
+  </text>
+
+  <rect x="40" y="84" width="820" height="470" rx="16" fill="#ffffff" stroke="#dfe3ea"/>
+
+  <text x="66" y="126" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#2e3338" letter-spacing="1.4">TRANSCRIPT</text>
+  <text x="196" y="126" font-family="Inter, Segoe UI, sans-serif" font-size="15" fill="#5c5e66">speaker · 1:50</text>
+  <text x="820" y="130" font-family="Inter, Segoe UI, sans-serif" font-size="22" fill="#4e5058" text-anchor="end">×</text>
+
+  <line x1="40" y1="150" x2="860" y2="150" stroke="#eef0f4"/>
+
+  <text x="86" y="196" font-family="Inter, Segoe UI, sans-serif" font-size="21" fill="#5c5e66">So the plan is mostly about keeping the</text>
+  <text x="86" y="228" font-family="Inter, Segoe UI, sans-serif" font-size="21" fill="#5c5e66">two copies of the library in step.</text>
+
+  <rect x="56" y="250" width="788" height="86" rx="6" fill="#eceefc"/>
+  <rect x="56" y="250" width="6" height="86" rx="3" fill="#5865f2"/>
+  <text x="86" y="284" font-family="Inter, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#5865f2">▸</text>
+  <text x="112" y="284" font-family="Inter, Segoe UI, sans-serif" font-size="21" fill="#2e3338">A weekly snapshot is enough, and it only</text>
+  <text x="112" y="316" font-family="Inter, Segoe UI, sans-serif" font-size="21" fill="#2e3338">needs to run on the machine that holds it.</text>
+
+  <text x="86" y="378" font-family="Inter, Segoe UI, sans-serif" font-size="21" fill="#5c5e66">Nothing else needs to be synced.</text>
+  <text x="86" y="424" font-family="Inter, Segoe UI, sans-serif" font-size="21" fill="#5c5e66">That keeps the rest of it simple.</text>
+  <text x="86" y="470" font-family="Inter, Segoe UI, sans-serif" font-size="21" fill="#5c5e66">And it leaves room to change our minds.</text>
+
+  <line x1="40" y1="502" x2="860" y2="502" stroke="#eef0f4"/>
+  <text x="72" y="534" font-family="Inter, Segoe UI, sans-serif" font-size="17" fill="#5865f2">▶</text>
+  <text x="102" y="534" font-family="Inter, Segoe UI, sans-serif" font-size="16" fill="#5c5e66">0:12 / 1:50</text>
+  <text x="836" y="534" font-family="Inter, Segoe UI, sans-serif" font-size="14" fill="#8b8f96" text-anchor="end">on device</text>
+</svg>

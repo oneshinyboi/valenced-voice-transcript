@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core/1.1.0/core-1.1.0.module",
+    "group": "app.valenced",
+    "module": "core",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.18.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core.aar",
+          "url": "core-android-1.1.0.aar",
+          "size": 323745,
+          "sha512": "d2d1ab9cc3977607be136739a3be7f5f8a87a5231d29632f838aa18bd31ac2969f58ac252efbe53a5642ce8523a59d2f2d26e766348dff010081c68314791e0b",
+          "sha256": "51bc062e53208785dce63a5142676413fb2e9d05a7128ed8d38814a2344b313e",
+          "sha1": "77c880989a9c6bb8084e67c419f9e05f762d9a20",
+          "md5": "5feca2c5adb715aaaf87cbc97e450320"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.18.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core.aar",
+          "url": "core-android-1.1.0.aar",
+          "size": 323745,
+          "sha512": "d2d1ab9cc3977607be136739a3be7f5f8a87a5231d29632f838aa18bd31ac2969f58ac252efbe53a5642ce8523a59d2f2d26e766348dff010081c68314791e0b",
+          "sha256": "51bc062e53208785dce63a5142676413fb2e9d05a7128ed8d38814a2344b313e",
+          "sha1": "77c880989a9c6bb8084e67c419f9e05f762d9a20",
+          "md5": "5feca2c5adb715aaaf87cbc97e450320"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "core-android-sources.jar",
+          "url": "core-android-1.1.0-sources.jar",
+          "size": 45759,
+          "sha512": "162ab18902d364e435718e3f1df7d7c18885aa87c220d8adf269cee8954c7022462de7fdaeef2cde254e0e4ddcd2b7622719fefe7891dd3416eac7073d80f033",
+          "sha256": "0dad4583f1a5afd5aab62c5f14373feac28bddae52703cbbeff5e7d276085023",
+          "sha1": "e1d3463ab5124d6655263105f562d5c8040fe6b1",
+          "md5": "578fa6faf346c952dd07ada4f5d68177"
+        }
+      ]
+    }
+  ]
+}

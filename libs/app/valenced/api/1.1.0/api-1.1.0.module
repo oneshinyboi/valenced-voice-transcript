@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "app.valenced",
+    "module": "api",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "app.valenced",
+          "module": "core",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.luckypray",
+          "module": "dexkit",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "api-1.1.0.aar",
+          "url": "api-1.1.0.aar",
+          "size": 30679,
+          "sha512": "fd74c6e53424074d8436edf3355c7d30327998f191ae07d3ac8a1a17ed7667ac6b9c50c5cc7194f02ee342d60e7c79793b8edb8391701f295e4c6b28f67e7075",
+          "sha256": "a7c7b9300b14e609a0eb5e3074def0937db5624ee223b47a72f12d4c09b01548",
+          "sha1": "d26c557b7b000490187a4bf1351f95d2aea2bdf1",
+          "md5": "ba41b32de505bd305343089efe9f9e27"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "app.valenced",
+          "module": "core",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.luckypray",
+          "module": "dexkit",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "api-1.1.0.aar",
+          "url": "api-1.1.0.aar",
+          "size": 30679,
+          "sha512": "fd74c6e53424074d8436edf3355c7d30327998f191ae07d3ac8a1a17ed7667ac6b9c50c5cc7194f02ee342d60e7c79793b8edb8391701f295e4c6b28f67e7075",
+          "sha256": "a7c7b9300b14e609a0eb5e3074def0937db5624ee223b47a72f12d4c09b01548",
+          "sha1": "d26c557b7b000490187a4bf1351f95d2aea2bdf1",
+          "md5": "ba41b32de505bd305343089efe9f9e27"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "api-1.1.0-sources.jar",
+          "url": "api-1.1.0-sources.jar",
+          "size": 9011,
+          "sha512": "c18396e41b5c790d71ea081d97ffef3c2d83d66cbd2358ed26a5166c9d1032debd3eeca0e6b57ac75c939c3f0b5042bab87cc797bfe5001535b54d2d845db1f1",
+          "sha256": "6e00f555d11fc2775aa1264db7160c891f80a8d682fa8ad103875f7eeb711017",
+          "sha1": "ef685bdab8f523453430216a9a75d73d38fc5344",
+          "md5": "f349d2053504a7ae1a5b3c60f932364e"
+        }
+      ]
+    }
+  ]
+}
